@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OLED TV Black Friday 2026 Deals</title>
+  <meta name="description" content="Black Friday 2026 deals on 75 to 85 inch OLED TVs from Samsung, Sony, and LG, with shipping notes for ZIP 77040. 17 deals. Prices checked Nov 27, 2026. Confirm at the store before you buy.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23DB011C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' font-family='system-ui,sans-serif' font-weight='700' fill='%23fff'%3EO%3C/text%3E%3C/svg%3E">
+  <style>
+
+    :root {
+      --red: #DB011C;
+      --ink: #0f1111;
+      --muted: #565959;
+      --line: #ddd;
+      --bg: #fff;
+      --panel: #f7f7f7;
+      --badge: #cc0c39;
+      --max: 1200px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: #007185; }
+    .skip {
+      position: absolute; left: -999px; top: 0;
+      background: #fff; color: var(--ink); padding: 12px 16px; z-index: 40;
+    }
+    .skip:focus { left: 8px; top: 8px; }
+
+    .header {
+      position: sticky; top: 0; z-index: 20;
+      background: #fff;
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 1px 3px rgba(0,0,0,.06);
+    }
+    .header-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 10px 16px 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .checked { margin: 0; color: var(--muted); font-size: 12px; white-space: nowrap; }
+    .search-wrap { position: relative; }
+    .search-wrap svg {
+      position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
+      width: 18px; height: 18px; color: var(--muted); pointer-events: none;
+    }
+    #q {
+      width: 100%;
+      height: 48px;
+      padding: 0 16px 0 40px;
+      border: 2px solid #888;
+      border-radius: 8px;
+      font-size: 16px;
+      background: #fff;
+      color: var(--ink);
+    }
+    #q:focus {
+      outline: none;
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(219,1,28,.15);
+    }
+    .toolbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+    .count { font-size: 14px; color: var(--ink); }
+    .count strong { font-weight: 700; }
+    .toolbar-right { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+    label.sr, .field-label {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    #sort {
+      height: 40px;
+      padding: 0 28px 0 10px;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23565959' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 10px center;
+      appearance: none;
+      font: inherit;
+      font-size: 14px;
+      color: var(--ink);
+    }
+    #filter-btn, .done, .clear-btn, .cta, summary {
+      min-height: 44px;
+      font: inherit;
+    }
+    #filter-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 14px;
+      border: 1px solid #bbb;
+      border-radius: 8px;
+      background: #fff;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    #filter-btn .dot {
+      display: none;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+    #filter-btn.has-filters .dot { display: inline-block; }
+    #filter-btn:focus-visible, #q:focus-visible, #sort:focus-visible, .cta:focus-visible, .done:focus-visible, .clear-btn:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 2px;
+    }
+
+    .layout {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 16px 24px;
+    }
+    .results { min-width: 0; }
+
+    /* Sidebar hidden off-canvas on mobile */
+    .backdrop {
+      display: none;
+      position: fixed; inset: 0;
+      background: rgba(15,17,17,.45);
+      z-index: 30;
+    }
+    .backdrop.open { display: block; }
+    .sidebar {
+      position: fixed;
+      top: 0; left: 0; bottom: 0;
+      width: min(320px, 88vw);
+      background: #fff;
+      z-index: 31;
+      transform: translateX(-105%);
+      transition: transform .2s ease;
+      overflow: auto;
+      padding: 16px 16px 32px;
+      box-shadow: 2px 0 12px rgba(0,0,0,.12);
+    }
+    .sidebar.open { transform: translateX(0); }
+    .sidebar-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .sidebar-head h2 { margin: 0; font-size: 1.1rem; }
+    .done, .clear-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .done { background: var(--red); color: #fff; border: none; }
+    .clear-btn {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      width: 100%;
+      margin-top: 16px;
+    }
+    .filter-group { margin: 16px 0 0; }
+    .filter-group h3 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      font-weight: 700;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+    }
+    .check {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 7px 0;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1.3;
+    }
+    .check input {
+      width: 18px; height: 18px;
+      margin: 1px 0 0;
+      accent-color: var(--red);
+      flex: 0 0 auto;
+    }
+    .check .n { color: var(--muted); margin-left: auto; padding-left: 8px; }
+    .check input:disabled + .lab, .check input:disabled ~ .n { color: #aaa; }
+
+    .list { border-top: 1px solid var(--line); }
+    .row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .thumb {
+      width: 88px;
+      height: 88px;
+      flex: 0 0 88px;
+      object-fit: contain;
+      background: #f3f3f3;
+      border-radius: 8px;
+    }
+    .body { flex: 1; min-width: 0; display: grid; gap: 8px; }
+    .name { margin: 0; font-size: 1.05rem; font-weight: 700; line-height: 1.3; }
+    .meta { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+    .model { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .buy { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+    .price-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .price { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+    .was { color: var(--muted); text-decoration: line-through; font-size: 14px; }
+    .badge {
+      display: inline-block;
+      background: var(--badge);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 3px;
+      letter-spacing: .01em;
+    }
+    .save { color: #067d62; font-size: 13px; font-weight: 600; }
+    .dates { color: var(--muted); font-size: 12px; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      min-width: 160px;
+    }
+    .cta:hover { filter: brightness(1.05); color: #fff; }
+    .hidden { display: none !important; }
+    .empty { padding: 32px 0; text-align: center; }
+    .empty h2 { margin: 0 0 8px; font-size: 1.15rem; }
+    .empty p { margin: 0 0 16px; color: var(--muted); }
+
+    details {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+      cursor: pointer;
+      font-weight: 700;
+      padding: 4px 0;
+      border-top: 1px solid var(--line);
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--muted); font-weight: 400; }
+    details[open] summary::after { content: "–"; }
+    .panel { padding: 8px 0 20px; color: var(--muted); font-size: 15px; }
+    .panel h3 { margin: 16px 0 8px; font-size: 1rem; color: var(--ink); }
+    .panel h3:first-child { margin-top: 0; }
+    .panel ul { margin: 0; padding-left: 1.15em; }
+    .panel li { margin: 0 0 8px; }
+    .links { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    .links a {
+      display: flex; flex-direction: column; justify-content: center;
+      min-height: 44px; padding: 8px 12px;
+      border: 1px solid var(--line); border-radius: 8px;
+      color: var(--ink); text-decoration: none;
+    }
+    .links a span { color: var(--muted); font-size: 12px; }
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 8px 16px 40px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (min-width: 800px) {
+      .header-inner, .layout, details, footer { padding-left: 24px; padding-right: 24px; }
+      .brand h1 { font-size: 1.2rem; }
+      #filter-btn, .sidebar-head .done { display: none; }
+      .backdrop { display: none !important; }
+      .layout {
+        display: grid;
+        grid-template-columns: 220px minmax(0, 1fr);
+        gap: 28px;
+        align-items: start;
+        padding-top: 16px;
+      }
+      .sidebar {
+        position: sticky;
+        top: 120px;
+        left: auto; bottom: auto;
+        width: auto;
+        height: calc(100vh - 136px);
+        transform: none;
+        box-shadow: none;
+        padding: 0 8px 24px 0;
+        background: transparent;
+        overflow: auto;
+        z-index: 1;
+      }
+      .row { padding: 18px 0; gap: 16px; }
+      .thumb { width: 96px; height: 96px; flex-basis: 96px; }
+      .body { grid-template-columns: 1fr 220px; align-items: start; }
+      .buy { align-items: flex-end; text-align: right; }
+      .price-row { justify-content: flex-end; }
+      .links { grid-template-columns: 1fr 1fr; }
+    }
+    body.lock { overflow: hidden; }
+  
+  
+    .ec-badge {
+      display: inline-block;
+      background: #7c4a03;
+      color: #fff8e8;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 7px;
+      border-radius: 3px;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    .name-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; }
+    .rating-line { margin: 4px 0 0; font-size: 13px; line-height: 1.35; }
+    .stars { color: #de7921; font-weight: 700; margin-right: 4px; }
+    .rating-num { font-weight: 700; }
+    .rating-count, .rating-source { color: var(--muted); }
+    .no-rating { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+      margin: 8px 0 0;
+    }
+    .ec-help {
+      display: inline-block;
+      width: 16px; height: 16px;
+      border: 1px solid var(--muted);
+      border-radius: 50%;
+      text-align: center;
+      font-size: 11px;
+      line-height: 14px;
+      color: var(--muted);
+      cursor: help;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .filter-check { display: flex; align-items: flex-start; gap: 8px; margin: 6px 0; font-size: 14px; }
+    .filter-check input { margin-top: 3px; }
+    
+  
+    .shipping {
+      color: var(--ink);
+      font-size: 13px;
+      line-height: 1.4;
+      margin: 4px 0 0;
+    }
+    .shipping-label {
+      font-weight: 700;
+      margin-right: 4px;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1>OLED TV Black Friday 2026</h1>
+        <p class="checked">Prices checked Nov 27, 2026</p>
+      </div>
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3-3"/></svg>
+        <input id="q" type="search" placeholder="Search models, brands, or stores" autocomplete="off" enterkeyhint="search" aria-label="Search models, brands, or stores">
+      </div>
+      <div class="toolbar">
+        <div class="count" id="count" aria-live="polite"></div>
+        <div class="toolbar-right">
+          <button type="button" id="filter-btn" aria-controls="sidebar" aria-expanded="false">
+            <span class="dot" aria-hidden="true"></span> Filter
+          </button>
+          <label class="field-label" for="sort">Sort</label>
+          <select id="sort" aria-label="Sort by">
+            <option value="featured">Featured</option>
+            <option value="pct">% Savings</option>
+            <option value="save">Biggest savings</option>
+            <option value="rating">Rating</option>
+            <option value="price">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="backdrop" id="backdrop" hidden></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Filters">
+      <div class="sidebar-head">
+        <h2>Filters</h2>
+        <button type="button" class="done" id="close-filters">Done</button>
+      </div>
+      <div class="filter-group">
+        <h3>Editor's Choice <span class="ec-help" title="Current 77 or 83 inch OLEDs with a deep discount, generally 25% or more off the store's listed regular price, from the brand or a major retailer. Picked from this list; not a paid placement.">?</span></h3>
+        <label class="filter-check"><input type="checkbox" id="ec-only"> Show only Editor's Choice</label>
+        <p class="note">About 25% or more off the store's listed regular price. Not a paid placement.</p>
+      </div>
+      <div class="filter-group">
+        <h3>Rating</h3>
+        <label class="filter-check"><input type="checkbox" id="min4"> Min rating 4+</label>
+      </div>
+      <div class="filter-group">
+        <h3>Size</h3>
+        <div id="cat-list"></div>
+      </div>
+      <div class="filter-group">
+        <h3>Brand</h3>
+        <div id="brand-list"></div>
+      </div>
+      <div class="filter-group">
+        <h3>Store</h3>
+        <div id="store-list"></div>
+      </div>
+      <button type="button" class="clear-btn hidden" id="clear">Clear filters</button>
+    </aside>
+
+    <div class="results" id="results">
+      <div class="list" id="list"></div>
+    </div>
+  </div>
+
+  <details id="tips" open>
+    <summary>Buying tips and model comparison</summary>
+    <div class="panel">
+      <h3>What this list covers</h3>
+      <ul>
+        <li>75 to 85 inch OLED TVs, mostly 77 and 83 inch models, with an emphasis on picture quality and decent built-in sound.</li>
+        <li>Prices were checked Friday, Nov 27, 2026 (Black Friday) in the America/Chicago time zone.</li>
+        <li>Shipping notes are for ZIP 77040 (Houston / Jersey Village) when a store actually showed a cost or date for that ZIP. If it did not, the card says see store.</li>
+      </ul>
+      <h3>How the models compare</h3>
+      <ul>
+        <li>Samsung S90H (2026): glare-free OLED in the middle of Samsung's current OLED line. The 77-inch is $1,899.99 at Samsung.com, $1,800 off the listed regular price. P.C. Richard had it at $1,897.99.</li>
+        <li>Samsung S85H: a step down at $1,799.99 for 77 inches at Samsung.com. It does not use the S90H's OLED HDR+ glare-free stack.</li>
+        <li>Samsung S95H: the current flagship, brighter, with Art Store and a wireless one-connect option. The 77-inch is $3,499.99 at Samsung.com.</li>
+        <li>Sony Bravia 8 (2024): Acoustic Surface Audio+ uses the screen as the speaker, which is the main reason to look at it if built-in sound matters. The 77-inch is $2,199.99 at Sony and $2,198 at Amazon and P.C. Richard. Amazon showed free delivery Sunday, Nov 29, sold by Amazon.</li>
+        <li>Sony Bravia 6 (2026): the cheaper current Sony OLED. The 77-inch is $1,799.99 at Sony.com.</li>
+        <li>LG C6H (2026): at 77 and 83 inches this is LG's brighter C-series panel. The 77-inch is $1,999.99 at LG.com. LG also advertised free install and haul-away on eligible orders of $1,499 or more.</li>
+        <li>LG G6 (2026): the brighter gallery-style flagship, with a supplied flush wall mount and a 5-year panel warranty. The 77-inch is $3,499.99 at LG.com. The same page listed the 83-inch at $4,999.99.</li>
+        <li>I did not find a 77 or 83 inch Sony Bravia 8 II for sale at Best Buy or on Sony.com while building this list.</li>
+        <li>Panasonic does sell 77-inch OLED sets in the US (the 2025 Z8BA and Z95B). I could not confirm a current price at a major retailer today, so those are not on the cards.</li>
+        <li>Costco's 77-inch S90H is a members-only warehouse model (QN77S90HDEXZA) and includes an Allstate 3-year plan. A membership is required.</li>
+      </ul>
+      <h3>Before you buy</h3>
+      <ul>
+        <li>Confirm the live price, tax, and delivery date on the product page. Black Friday prices can change.</li>
+        <li>Large TVs often ship freight. A free shipping label may still mean a scheduled delivery window, not a two-day parcel.</li>
+        <li>Costco delivery is room-of-choice in the box, within about 50 miles of a warehouse, and does not include setup or package removal.</li>
+        <li>P.C. Richard's pages opened with a default ZIP of 20149, not 77040, so those freight prices are not Houston quotes.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details id="about">
+    <summary>About this list</summary>
+    <div class="panel">
+      <p>This is a snapshot for sharing, not a live tracker. I checked prices on Friday, Nov 27, 2026 (Black Friday), in the America/Chicago time zone. The list is limited to 75 to 85 inch OLED TVs, mainly 77 and 83 inch models.</p>
+      <p>A row is on this list only when I had a current sale price and a direct product-page link. The crossed-out regular price is the strikethrough or list price on that store's page when the page showed one. If a store did not show a regular price, the card leaves it off.</p>
+      <p>Shipping and pickup notes come only from pages I opened in this pass. For ZIP 77040, I used a date or cost only when the page actually showed it. Best Buy blocked unattended fulfillment checks, so those cards say see store for Houston delivery and pickup. Samsung.com asks for a ZIP before it shows a date; product offers listed free shipping. SamMobile reported on Nov 24 that Samsung was offering next-day delivery at no extra cost on eligible orders placed by 3 PM. I did not see that 3 PM line on the Samsung product page today. Costco.com did not show a live price without a membership; the $1,899.99 figure is the Holiday Savings / warehouse price checked Nov 26 and advertised through Nov 30.</p>
+      <p>I left Samsung.com star counts off the cards because those pages mix reviews from other sizes in the same series. Ratings that do appear come from Best Buy, Amazon, or P.C. Richard when the listing showed them. Editor's Choice is a short list of current 77 or 83 inch OLEDs with a deep discount, generally 25% or more off the store's listed regular price, from the brand or a major retailer. It is not a paid placement.</p>
+      <p>Prices, stock, and delivery dates can change. Confirm the live price and the shipping quote on the store page before you buy.</p>
+    </div>
+  </details>
+
+  <details id="sources">
+    <summary>Store and source links</summary>
+    <div class="panel">
+      <div class="links" id="source-links"></div>
+    </div>
+  </details>
+
+  <footer>
+    <p>Prices change and were checked Nov 27, 2026, in the America/Chicago time zone. Confirm the live price and shipping on the store page before you buy.</p>
+  </footer>
+
+  <script>
+    const DEALS = [{"name": "Samsung 77\" S90H OLED 4K (2026)", "model": "QN77S90HAEXZA", "category": "77-inch", "store": "Samsung", "brand": "Samsung", "sale": 1899.99, "saleText": "$1,899.99", "regular": 3699.99, "saveText": "$1,800 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Free shipping was listed on the offer. Enter ZIP 77040 on the page for a delivery date. A Nov 24 SamMobile report said Samsung was offering next-day delivery at no extra cost on eligible orders placed by 3 PM; I did not see that 3 PM line on the product page today.", "url": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s90h-sku-qn77s90haexza/", "img": "img/samsung-qn77s90haexza-samsung-77-s90h-oled-4k-2026-77d321.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": true}, {"name": "Samsung 77\" S90H OLED 4K (2026)", "model": "QN77S90H", "category": "77-inch", "store": "P.C. Richard", "brand": "Samsung", "sale": 1897.99, "saleText": "$1,897.99", "regular": 3297.99, "saveText": "$1,400 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Shipping to 77040 was not shown. The page defaulted to ZIP 20149 and listed $250 freight there. See store for a Houston quote. A free wall-installation rebate up to $239 was advertised.", "url": "https://www.pcrichard.com/samsung-77-class-s90h-series-oled-4k-uhd-smart-tizen-tv/QN77S90H.html", "img": "img/p-c-richard-qn77s90h-samsung-77-s90h-oled-4k-2026-94842f.webp", "rating": 4.8, "reviews": 323, "ratingSource": "P.C. Richard (series reviews likely included)", "editorsChoice": true}, {"name": "Samsung 77\" S90H OLED 4K (2026)", "model": "QN77S90HAEXZA", "category": "77-inch", "store": "Best Buy", "brand": "Samsung", "sale": 1897.99, "saleText": "$1,897.99", "regular": 3699.99, "saveText": "$1,802 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "A marketplace SKU on this product showed $16.49 shipping. I could not read Best Buy's own delivery date or Houston pickup for ZIP 77040 in this pass. See store.", "url": "https://www.bestbuy.com/product/samsung-77-class-s90h-oled-4k-glare-free-tv-with-samsungvisionai-2026/JJGRF3Q39Y", "img": "img/best-buy-qn77s90haexza-samsung-77-s90h-oled-4k-2026-afb8b8.webp", "rating": 4.9, "reviews": 68, "ratingSource": "Best Buy", "editorsChoice": true}, {"name": "Samsung 77\" S90H OLED, Costco model, with Allstate 3-year plan", "model": "QN77S90HDEXZA", "category": "77-inch", "store": "Costco", "brand": "Samsung", "sale": 1899.99, "saleText": "$1,899.99", "regular": 3699.99, "saveText": "$1,800 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Members only. The live Costco.com price was hidden without a membership; $1,899.99 was the Holiday Savings / warehouse price checked Nov 26 and advertised through Nov 30. Delivery is in a box to the room of choice, within 50 miles of a Costco warehouse, with no setup, installation, or package removal. Enter 77040 on the page for a date.", "url": "https://www.costco.com/p/-/samsung-77-class-s90h-oled-series-4k-vision-ai-smart-tv-allstate-3-year-protection-plan-bundle-included-for-5-years-of-total-coverage/4201001261", "img": "img/costco-qn77s90hdexza-samsung-77-s90h-oled-costco-model-with--a35c8b.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": false}, {"name": "Samsung 77\" S85H OLED 4K (2026)", "model": "QN77S85HAEXZA", "category": "77-inch", "store": "Samsung", "brand": "Samsung", "sale": 1799.99, "saleText": "$1,799.99", "regular": 2799.99, "saveText": "$1,000 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "In stock on Samsung.com. Enter ZIP 77040 on the page for a delivery date and cost.", "url": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s85h-sku-qn77s85haexza/", "img": "img/samsung-qn77s85haexza-samsung-77-s85h-oled-4k-2026-34016a.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": true}, {"name": "Samsung 77\" S95H OLED 4K (2026)", "model": "QN77S95HAFXZA", "category": "77-inch", "store": "Samsung", "brand": "Samsung", "sale": 3499.99, "saleText": "$3,499.99", "regular": 4499.99, "saveText": "$1,000 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "In stock on Samsung.com. Enter ZIP 77040 on the page for a delivery date and cost.", "url": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s95h-sku-qn77s95hafxza/", "img": "img/samsung-qn77s95hafxza-samsung-77-s95h-oled-4k-2026-2a7e7a.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": false}, {"name": "Samsung 83\" S90H OLED 4K (2026)", "model": "QN83S90HAEXZA", "category": "83-inch", "store": "Samsung", "brand": "Samsung", "sale": 3299.99, "saleText": "$3,299.99", "regular": 5299.99, "saveText": "$2,000 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "In stock on Samsung.com. Enter ZIP 77040 on the page for a delivery date and cost.", "url": "https://www.samsung.com/us/tvs/oled-tv/83-inch-oled-4k-tv-s90h-sku-qn83s90haexza/", "img": "img/samsung-qn83s90haexza-samsung-83-s90h-oled-4k-2026.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": true}, {"name": "Sony 77\" Bravia 8 OLED (K-77XR80, 2024)", "model": "K-77XR80", "category": "77-inch", "store": "Sony", "brand": "Sony", "sale": 2199.99, "saleText": "$2,199.99", "regular": 2999.99, "saveText": "$800 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Free shipping was listed. Pickup as early as today was shown, but not confirmed for ZIP 77040. See store for a Houston delivery date.", "url": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k77xr80", "img": "img/sony-k-77xr80-sony-77-bravia-8-oled-k-77xr80-2024-d3418c.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": true}, {"name": "Sony 77\" Bravia 8 OLED (K-77XR80, 2024)", "model": "K77XR80", "category": "77-inch", "store": "P.C. Richard", "brand": "Sony", "sale": 2198.0, "saleText": "$2,198", "regular": 2998.0, "saveText": "$800 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "The page showed free freight for default ZIP 20149, with the carrier calling in 5 to 7 business days for curbside delivery. That ZIP is not 77040. See store for Houston.", "url": "https://www.pcrichard.com/sony-77-class-bravia-8-series-oled-4k-uhd-smart-google-tv/K77XR80.html", "img": "img/p-c-richard-k77xr80-sony-77-bravia-8-oled-k-77xr80-2024-66f7a3.webp", "rating": 4.0, "reviews": 68, "ratingSource": "P.C. Richard", "editorsChoice": true}, {"name": "Sony 77\" Bravia 8 OLED (K-77XR80, 2024)", "model": "K-77XR80", "category": "77-inch", "store": "Amazon", "brand": "Sony", "sale": 2198.0, "saleText": "$2,198", "regular": 2498.0, "saveText": "$300 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Free delivery Sunday, Nov 29, sold by Amazon and in stock. Unpacking and haul-away were offered at checkout.", "url": "https://www.amazon.com/Sony-Exclusive-Features-PlayStation%C2%AE-K-77XR80/dp/B0CVQGRW9F", "img": "img/amazon-k-77xr80-sony-77-bravia-8-oled-k-77xr80-2024-0e8539.webp", "rating": 3.8, "reviews": 500, "ratingSource": "Amazon", "editorsChoice": false}, {"name": "Sony 77\" Bravia 8 OLED (K-77XR80, 2024)", "model": "K77XR80", "category": "77-inch", "store": "Best Buy", "brand": "Sony", "sale": 2199.99, "saleText": "$2,199.99", "regular": null, "saveText": "See store", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Free shipping was listed on the offer. Delivery and pickup near Houston (ZIP 77040): see store.", "url": "https://www.bestbuy.com/product/sony-77-class-bravia-8-oled-4k-uhd-smart-google-tv-with-gemini-2024/J7XSRH5959", "img": "img/best-buy-k77xr80-sony-77-bravia-8-oled-k-77xr80-2024-29837d.webp", "rating": 4.6, "reviews": 639, "ratingSource": "Best Buy", "editorsChoice": false}, {"name": "Sony 77\" Bravia 6 OLED (K-77A60, 2026)", "model": "K-77A60", "category": "77-inch", "store": "Sony", "brand": "Sony", "sale": 1799.99, "saleText": "$1,799.99", "regular": 2999.99, "saveText": "$1,200 off", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Free shipping was listed. A Houston delivery date for ZIP 77040 was not shown. See store.", "url": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k77a60", "img": "img/sony-k-77a60-sony-77-bravia-6-oled-k-77a60-2026-def33d.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": true}, {"name": "LG 77\" C6H OLED evo AI (2026)", "model": "OLED77C6HUP", "category": "77-inch", "store": "LG", "brand": "LG", "sale": 1999.99, "saleText": "$1,999.99", "regular": null, "saveText": "See store", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Listed as a Black Friday price. LG also advertised free install and haul-away on eligible orders of $1,499 or more. Enter ZIP 77040 on the page for a delivery date, or see store.", "url": "https://www.lg.com/us/tvs/lg-oled77c6hup-oled-4k-tv", "img": "img/lg-oled77c6hup-lg-77-c6h-oled-evo-ai-2026-6bd0d1.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": false}, {"name": "LG 77\" C6H OLED evo AI (2026)", "model": "OLED77C6HUP", "category": "77-inch", "store": "Best Buy", "brand": "LG", "sale": 1999.99, "saleText": "$1,999.99", "regular": null, "saveText": "See store", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "The Best Buy product page loaded; I could not read a ZIP 77040 delivery date or pickup list in this pass. See store.", "url": "https://www.bestbuy.com/product/lg-77-class-c6h-series-oled-evo-ai-4k-smart-webos-tv-with-hyper-radiant-color-tech-2026/JJ8VPZKKFW", "img": "img/best-buy-oled77c6hup-lg-77-c6h-oled-evo-ai-2026-60adb4.webp", "rating": 4.9, "reviews": 130, "ratingSource": "Best Buy", "editorsChoice": false}, {"name": "LG 83\" C6H OLED evo AI (2026)", "model": "OLED83C6HUP", "category": "83-inch", "store": "LG", "brand": "LG", "sale": 3299.99, "saleText": "$3,299.99", "regular": null, "saveText": "See store", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Listed as a Black Friday price on the 83-inch C6H page. LG advertised free install and haul-away on eligible orders of $1,499 or more. Enter ZIP 77040, or see store.", "url": "https://www.lg.com/us/tvs/lg-oled83c6hup-oled-4k-tv", "img": "img/lg-oled83c6hup-lg-83-c6h-oled-evo-ai-2026-23dcf4.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": false}, {"name": "LG 77\" G6 OLED evo AI, flush wall mount included (2026)", "model": "OLED77G6WUA", "category": "77-inch", "store": "LG", "brand": "LG", "sale": 3499.99, "saleText": "$3,499.99", "regular": null, "saveText": "See store", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Listed as a Black Friday price. A flush wall mount is included. LG advertised free install and haul-away on eligible orders of $1,499 or more. Enter ZIP 77040, or see store.", "url": "https://www.lg.com/us/tvs/lg-oled77g6wua-oled-4k-tv", "img": "img/placeholder.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": false}, {"name": "LG 83\" G6 OLED evo AI, flush wall mount included (2026)", "model": "OLED83G6WUA", "category": "83-inch", "store": "LG", "brand": "LG", "sale": 4999.99, "saleText": "$4,999.99", "regular": null, "saveText": "See store", "dates": "Checked Nov 27, 2026. Confirm the live price.", "shipping": "Listed as a Black Friday price on the 83-inch G6 page. A flush wall mount is included. LG advertised free install and haul-away on eligible orders of $1,499 or more. Enter ZIP 77040, or see store.", "url": "https://www.lg.com/us/tvs/lg-oled83g6wua-oled-4k-tv", "img": "img/placeholder.webp", "rating": null, "reviews": null, "ratingSource": null, "editorsChoice": false}];
+    const CATEGORIES = ["77-inch", "83-inch"];
+    const STORES = ["Samsung", "P.C. Richard", "Best Buy", "Costco", "Sony", "Amazon", "LG"];
+    const BRANDS = ["Samsung", "Sony", "LG"];
+    const SOURCES = [{"title": "Samsung 77-inch S90H", "site": "Samsung", "date": "Nov 27, 2026", "href": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s90h-sku-qn77s90haexza/"}, {"title": "Samsung 77-inch S85H", "site": "Samsung", "date": "Nov 27, 2026", "href": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s85h-sku-qn77s85haexza/"}, {"title": "Samsung 77-inch S95H", "site": "Samsung", "date": "Nov 27, 2026", "href": "https://www.samsung.com/us/tvs/oled-tv/77-inch-oled-4k-tv-s95h-sku-qn77s95hafxza/"}, {"title": "Samsung 83-inch S90H", "site": "Samsung", "date": "Nov 27, 2026", "href": "https://www.samsung.com/us/tvs/oled-tv/83-inch-oled-4k-tv-s90h-sku-qn83s90haexza/"}, {"title": "Sony 77-inch Bravia 8", "site": "Sony", "date": "Nov 27, 2026", "href": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k77xr80"}, {"title": "Sony 77-inch Bravia 6", "site": "Sony", "date": "Nov 27, 2026", "href": "https://electronics.sony.com/tv-video/televisions/all-tvs/p/k77a60"}, {"title": "LG 77-inch C6H", "site": "LG", "date": "Nov 27, 2026", "href": "https://www.lg.com/us/tvs/lg-oled77c6hup-oled-4k-tv"}, {"title": "LG 83-inch C6H", "site": "LG", "date": "Nov 27, 2026", "href": "https://www.lg.com/us/tvs/lg-oled83c6hup-oled-4k-tv"}, {"title": "LG 77-inch G6", "site": "LG", "date": "Nov 27, 2026", "href": "https://www.lg.com/us/tvs/lg-oled77g6wua-oled-4k-tv"}, {"title": "LG 83-inch G6", "site": "LG", "date": "Nov 27, 2026", "href": "https://www.lg.com/us/tvs/lg-oled83g6wua-oled-4k-tv"}, {"title": "Best Buy 77-inch S90H", "site": "Best Buy", "date": "Nov 27, 2026", "href": "https://www.bestbuy.com/product/samsung-77-class-s90h-oled-4k-glare-free-tv-with-samsungvisionai-2026/JJGRF3Q39Y"}, {"title": "Best Buy 77-inch Bravia 8", "site": "Best Buy", "date": "Nov 27, 2026", "href": "https://www.bestbuy.com/product/sony-77-class-bravia-8-oled-4k-uhd-smart-google-tv-with-gemini-2024/J7XSRH5959"}, {"title": "Best Buy 77-inch C6H", "site": "Best Buy", "date": "Nov 27, 2026", "href": "https://www.bestbuy.com/product/lg-77-class-c6h-series-oled-evo-ai-4k-smart-webos-tv-with-hyper-radiant-color-tech-2026/JJ8VPZKKFW"}, {"title": "Costco 77-inch S90H with Allstate plan", "site": "Costco", "date": "Nov 27, 2026", "href": "https://www.costco.com/p/-/samsung-77-class-s90h-oled-series-4k-vision-ai-smart-tv-allstate-3-year-protection-plan-bundle-included-for-5-years-of-total-coverage/4201001261"}, {"title": "P.C. Richard 77-inch S90H", "site": "P.C. Richard", "date": "Nov 27, 2026", "href": "https://www.pcrichard.com/samsung-77-class-s90h-series-oled-4k-uhd-smart-tizen-tv/QN77S90H.html"}, {"title": "P.C. Richard 77-inch Bravia 8", "site": "P.C. Richard", "date": "Nov 27, 2026", "href": "https://www.pcrichard.com/sony-77-class-bravia-8-series-oled-4k-uhd-smart-google-tv/K77XR80.html"}, {"title": "Amazon 77-inch Bravia 8", "site": "Amazon", "date": "Nov 27, 2026", "href": "https://www.amazon.com/Sony-Exclusive-Features-PlayStation%C2%AE-K-77XR80/dp/B0CVQGRW9F"}, {"title": "SamMobile S90H sale note (Nov 24)", "site": "SamMobile", "date": "Nov 24, 2026", "href": "https://www.sammobile.com/news/samsungs-s90h-oled-tv-is-nearly-half-off-in-some-sizes-for-us-customers/"}];
+    const state = {
+      query: "",
+      sort: "featured",
+      cats: new Set(),
+      stores: new Set(),
+      brands: new Set(),
+      editorsOnly: false,
+      min4: false
+    };
+    const mq = window.matchMedia("(min-width: 800px)");
+    function money(n) {
+      if (n == null || isNaN(n)) return "";
+      return "$" + (Number(n) % 1 ? Number(n).toFixed(2) : Number(n).toFixed(0));
+    }
+    function savingsValue(d) {
+      if (d.sale != null && d.regular != null) return d.regular - d.sale;
+      return -1;
+    }
+    function pctOff(d) {
+      if (d.sale != null && d.regular != null && d.regular > d.sale) {
+        return Math.round(((d.regular - d.sale) / d.regular) * 100);
+      }
+      return null;
+    }
+    function formatCount(n) {
+      return Number(n).toLocaleString("en-US");
+    }
+    function formatRating(n) {
+      const s = n.toFixed(2).replace(/\.?0+$/, "");
+      return s;
+    }
+    function el(tag, attrs, children) {
+      const n = document.createElement(tag);
+      if (attrs) {
+        for (const [k, v] of Object.entries(attrs)) {
+          if (k === "text") n.textContent = v;
+          else if (k === "html") n.innerHTML = v;
+          else if (k.slice(0, 2) === "on") n[k] = v;
+          else if (k === "checked" || k === "disabled" || k === "hidden") {
+            if (v) n.setAttribute(k, "");
+          } else if (v != null) n.setAttribute(k, v);
+        }
+      }
+      if (children) for (const c of children) if (c) n.appendChild(c);
+      return n;
+    }
+    function matchesSearch(d, q) {
+      if (!q) return true;
+      const hay = (d.name + " " + d.model + " " + d.brand + " " + d.store + " " + d.category).toLowerCase();
+      return q.split(/\s+/).every((w) => hay.includes(w));
+    }
+    function hasRating(d) {
+      return d.rating != null && d.reviews;
+    }
+    function filtered() {
+      const q = state.query.trim().toLowerCase();
+      let rows = DEALS.filter((d) => {
+        if (!matchesSearch(d, q)) return false;
+        if (state.cats.size && !state.cats.has(d.category)) return false;
+        if (state.stores.size && !state.stores.has(d.store)) return false;
+        if (state.brands.size && !state.brands.has(d.brand)) return false;
+        if (state.editorsOnly && !d.editorsChoice) return false;
+        if (state.min4 && !(hasRating(d) && d.rating >= 4)) return false;
+        return true;
+      });
+      const copy = rows.slice();
+      if (state.sort === "price") {
+        copy.sort((a, b) => (a.sale == null ? Infinity : a.sale) - (b.sale == null ? Infinity : b.sale));
+      } else if (state.sort === "price-desc") {
+        copy.sort((a, b) => (b.sale == null ? -Infinity : b.sale) - (a.sale == null ? -Infinity : a.sale));
+      } else if (state.sort === "save") {
+        copy.sort((a, b) => {
+          const dlt = savingsValue(b) - savingsValue(a);
+          if (dlt) return dlt;
+          return (a.sale == null ? Infinity : a.sale) - (b.sale == null ? Infinity : b.sale);
+        });
+      } else if (state.sort === "pct") {
+        copy.sort((a, b) => {
+          const pa = pctOff(a), pb = pctOff(b);
+          const dlt = (pb == null ? -1 : pb) - (pa == null ? -1 : pa);
+          if (dlt) return dlt;
+          return savingsValue(b) - savingsValue(a);
+        });
+      } else if (state.sort === "rating") {
+        copy.sort((a, b) => {
+          const ar = hasRating(a) ? a.rating : -1;
+          const br = hasRating(b) ? b.rating : -1;
+          if (br !== ar) return br - ar;
+          const rc = (b.reviews || 0) - (a.reviews || 0);
+          if (rc) return rc;
+          return savingsValue(b) - savingsValue(a);
+        });
+      } else {
+        // Featured: Editor's Choice first, then deeper % off
+        copy.sort((a, b) => {
+          const ec = (b.editorsChoice ? 1 : 0) - (a.editorsChoice ? 1 : 0);
+          if (ec) return ec;
+          const pa = pctOff(a), pb = pctOff(b);
+          const dlt = (pb == null ? -1 : pb) - (pa == null ? -1 : pa);
+          if (dlt) return dlt;
+          return savingsValue(b) - savingsValue(a);
+        });
+      }
+      return copy;
+    }
+    function countFor(kind, value) {
+      const q = state.query.trim().toLowerCase();
+      return DEALS.filter((d) => {
+        if (!matchesSearch(d, q)) return false;
+        if (kind !== "cat" && state.cats.size && !state.cats.has(d.category)) return false;
+        if (kind !== "store" && state.stores.size && !state.stores.has(d.store)) return false;
+        if (kind !== "brand" && state.brands.size && !state.brands.has(d.brand)) return false;
+        if (state.editorsOnly && !d.editorsChoice) return false;
+        if (state.min4 && !(hasRating(d) && d.rating >= 4)) return false;
+        if (kind === "cat") return d.category === value;
+        if (kind === "store") return d.store === value;
+        if (kind === "brand") return d.brand === value;
+        return true;
+      }).length;
+    }
+    function filtersOn() {
+      return state.cats.size > 0 || state.stores.size > 0 || state.brands.size > 0 || state.editorsOnly || state.min4;
+    }
+    function checkbox(label, count, checked, onChange) {
+      const id = "f-" + label.replace(/[^a-z0-9]+/gi, "-").toLowerCase();
+      const input = el("input", { type: "checkbox", id, checked, disabled: count === 0 && !checked, onChange: (e) => onChange(e.target.checked) });
+      return el("label", { class: "filter-check" }, [
+        input,
+        el("span", { text: label + " (" + count + ")" })
+      ]);
+    }
+    function renderFilters() {
+      const cats = document.getElementById("cat-list");
+      const brands = document.getElementById("brand-list");
+      const stores = document.getElementById("store-list");
+      cats.replaceChildren();
+      brands.replaceChildren();
+      stores.replaceChildren();
+      CATEGORIES.forEach((c) => {
+        const n = countFor("cat", c);
+        cats.appendChild(checkbox(c, n, state.cats.has(c), (on) => { if (on) state.cats.add(c); else state.cats.delete(c); render(); }));
+      });
+      BRANDS.forEach((b) => {
+        const n = countFor("brand", b);
+        brands.appendChild(checkbox(b, n, state.brands.has(b), (on) => { if (on) state.brands.add(b); else state.brands.delete(b); render(); }));
+      });
+      STORES.forEach((s) => {
+        const n = countFor("store", s);
+        stores.appendChild(checkbox(s, n, state.stores.has(s), (on) => { if (on) state.stores.add(s); else state.stores.delete(s); render(); }));
+      });
+      const on = filtersOn();
+      document.getElementById("clear").classList.toggle("hidden", !on);
+      document.getElementById("filter-btn").classList.toggle("has-filters", on);
+    }
+    function ratingBlock(d) {
+      if (!hasRating(d)) {
+        return el("div", { class: "no-rating", text: "No rating yet" });
+      }
+      const title = formatRating(d.rating) + " out of 5 from " + formatCount(d.reviews) + " reviews" + (d.ratingSource ? " on " + d.ratingSource : "");
+      return el("div", { class: "rating-line", title }, [
+        el("span", { class: "stars", text: "★", "aria-hidden": "true" }),
+        el("span", { class: "rating-num", text: formatRating(d.rating) }),
+        el("span", { class: "rating-count", text: " (" + formatCount(d.reviews) + ")" }),
+        d.ratingSource ? el("span", { class: "rating-source", text: " · " + d.ratingSource }) : null
+      ]);
+    }
+    
+    
+    function renderList() {
+      const rows = filtered();
+      const total = DEALS.length;
+      const label = rows.length === total && !filtersOn()
+        ? rows.length + " results"
+        : rows.length + " of " + total + " results";
+      document.getElementById("count").innerHTML = "<strong>" + label + "</strong>";
+      const root = document.getElementById("list");
+      root.replaceChildren();
+      if (!rows.length) {
+        const box = el("div", { class: "empty" }, [
+          el("h2", { text: "No results" }),
+          el("p", { text: "Try a different search or clear the filters." }),
+          el("button", { class: "clear-btn", type: "button", text: "Clear filters", onClick: clearFilters, style: "width:auto;margin:0 auto;padding:0 16px;" })
+        ]);
+        root.appendChild(box);
+        return;
+      }
+      rows.forEach((d) => {
+        const pct = pctOff(d);
+        const showWas = d.regular != null && d.sale != null && d.regular > d.sale;
+        const priceRow = el("div", { class: "price-row" }, [
+          el("span", { class: "price", text: d.saleText })
+        ]);
+        if (showWas) priceRow.appendChild(el("span", { class: "was", text: money(d.regular) }));
+        if (pct != null) priceRow.appendChild(el("span", { class: "badge", text: pct + "% off" }));
+        const nameChildren = [];
+        if (d.editorsChoice) nameChildren.push(el("span", { class: "ec-badge", text: "Editor's Choice" }));
+        nameChildren.push(el("span", { text: d.name }));
+        const info = el("div", {}, [
+          el("h2", { class: "name name-row" }, nameChildren),
+          el("p", { class: "meta" }, [
+            el("span", { class: "model", text: d.model }),
+            document.createTextNode("  ·  " + d.brand + "  ·  " + d.category + "  ·  " + d.store)
+          ]),
+          ratingBlock(d)
+        ]);
+        if (d.shipping) {
+          const ship = el("p", { class: "shipping" }, [
+            el("span", { class: "shipping-label", text: "Shipping:" }),
+            document.createTextNode(d.shipping)
+          ]);
+          info.appendChild(ship);
+        }
+        if (d.dates && d.dates !== "See page") {
+          info.appendChild(el("div", { class: "dates", text: d.dates }));
+        }
+        const buy = el("div", { class: "buy" }, [priceRow]);
+        if (d.saveText && d.saveText !== "See store") {
+          buy.appendChild(el("div", { class: "save", text: d.saveText }));
+        }
+        buy.appendChild(el("a", {
+          class: "cta",
+          href: d.url,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          text: "View at " + d.store,
+          title: "Open this deal at " + d.store
+        }));
+        const img = el("img", {
+          class: "thumb",
+          src: d.img || "img/placeholder.webp",
+          alt: d.name,
+          width: "96",
+          height: "96",
+          loading: "lazy"
+        });
+        img.addEventListener("error", () => { img.src = "img/placeholder.webp"; });
+        const body = el("div", { class: "body" }, [info, buy]);
+        root.appendChild(el("article", { class: "row" }, [img, body]));
+      });
+    }
+
+    function render() {
+      renderFilters();
+      renderList();
+    }
+    function clearFilters() {
+      state.cats.clear();
+      state.stores.clear();
+      state.brands.clear();
+      state.editorsOnly = false;
+      state.min4 = false;
+      const ec = document.getElementById("ec-only");
+      const m4 = document.getElementById("min4");
+      if (ec) ec.checked = false;
+      if (m4) m4.checked = false;
+      render();
+    }
+    function setDrawer(open) {
+      const side = document.getElementById("sidebar");
+      const back = document.getElementById("backdrop");
+      side.classList.toggle("open", open);
+      document.getElementById("filter-btn").setAttribute("aria-expanded", open ? "true" : "false");
+      if (open) {
+        back.hidden = false;
+        document.body.style.overflow = "hidden";
+      } else {
+        back.hidden = true;
+        document.body.style.overflow = "";
+      }
+    }
+    document.getElementById("q").addEventListener("input", (e) => { state.query = e.target.value; render(); });
+    document.getElementById("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+    document.getElementById("filter-btn").addEventListener("click", () => setDrawer(true));
+    document.getElementById("close-filters").addEventListener("click", () => setDrawer(false));
+    document.getElementById("backdrop").addEventListener("click", () => setDrawer(false));
+    document.getElementById("clear").addEventListener("click", clearFilters);
+    document.getElementById("ec-only").addEventListener("change", (e) => { state.editorsOnly = e.target.checked; render(); });
+    document.getElementById("min4").addEventListener("change", (e) => { state.min4 = e.target.checked; render(); });
+    mq.addEventListener("change", () => { if (mq.matches) setDrawer(false); });
+    render();
+  
+    (function renderSources() {
+      const root = document.getElementById("source-links");
+      if (!root) return;
+      SOURCES.forEach((s) => {
+        const a = document.createElement("a");
+        a.href = s.href;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = s.title;
+        if (s.date) {
+          const span = document.createElement("span");
+          span.textContent = s.site + " · " + s.date;
+          a.appendChild(span);
+        }
+        root.appendChild(a);
+      });
+    })();
+  </script>
+</body>
+</html>
